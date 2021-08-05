@@ -27,12 +27,8 @@ touch ~/.config/nvim/lua/kyotorc/init.lua
 ```
 * Install dependencies:
     * First open up neovim with the command below
-```
-nvim -c "lua require(\"pluginList\")"
-```
+        `nvim -c "lua require(\"pluginList\")"`
     * Then once neovim is open(press enter to dismiss errors if any) run:
-```
-:PackerInstall
-```
+        `:PackerInstall`
 
 * Done!
