@@ -3,6 +3,7 @@
 ### Pre-requisites
 - Neovim v0.5 or above 
 - A [nerd-font](https://github.com/ryanoasis/nerd-fonts) for your terminal
+- [Universal CTags](https://github.com/universal-ctags/ctags)
 - Python 3.9 and the pynvim package installed via pip(optional)
 - node.js for installing LSPs
 
